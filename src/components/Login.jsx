@@ -10,7 +10,7 @@ import {
 } from "firebase/auth";
 import { auth } from "../utils/firebase";
 import { useNavigate } from "react-router-dom";
-import {addUser} from "../utils/userSlice.js";
+import {addUser} from "../redux-store/userSlice.js";
 
 const Login = () => {
     const [isSignInForm, setIsSignInForm] = useState(true);
